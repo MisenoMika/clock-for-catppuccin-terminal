@@ -1,0 +1,17 @@
+[project]
+name = "catppuccin-clock"
+version = "0.1.0"
+description = "透明背景的 Catppuccin Mocha 终端时钟"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["rich>=13"]
+
+[project.scripts]
+catppuccin-clock = "clock:main"
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["clock"]
